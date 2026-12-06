@@ -1,4 +1,4 @@
-Welcome to the News Highlights app!
+Welcome to the News Highlights app.
 This app provides the top news highlights from your country, allowing you to stay updated with the latest events and stories.
 You can read articles in detail, add your favourite articles to a personalized list, and remove them whenever you like.
 Additionally, the app features a search function to help you find specific news articles quickly and easily.
